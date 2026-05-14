@@ -14,13 +14,13 @@ public class Main {
         int clientOS1 = 1;
         int clientDeviceYear = 2015;
         if (clientOS1 == 0 && clientDeviceYear >= 2015) {
-                System.out.println("Установите версию приложения для iOS по ссылке");
+            System.out.println("Установите версию приложения для iOS по ссылке");
         } else if (clientOS1 == 0 && clientDeviceYear < 2015) {
-                System.out.println("Установите облегченную версию приложения для iOS по ссылке");
+            System.out.println("Установите облегченную версию приложения для iOS по ссылке");
         } else if (clientOS1 == 1 && clientDeviceYear >= 2015) {
-                System.out.println("Установите версию приложения для Android по ссылке");
-        } else if ( clientOS1 == 1 && clientDeviceYear < 2015){
-                System.out.println("Установите облегченную версию приложения для Android по ссылке");
+            System.out.println("Установите версию приложения для Android по ссылке");
+        } else if (clientOS1 == 1 && clientDeviceYear < 2015) {
+            System.out.println("Установите облегченную версию приложения для Android по ссылке");
         } else {
             System.out.println("Операционная система не поддерживается");
         }
